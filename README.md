@@ -2,7 +2,40 @@
 
 **[Tune-A-Video: One-Shot Tuning of Image Diffusion Models for Text-to-Video Generation](https://arxiv.org/abs/2212.11565)**
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/showlab/Tune-A-Video/blob/main/notebooks/Tune-A-Video.ipynb)
+## What is This?
+
+This repository implements **Tune-A-Video**, a powerful AI system that generates custom videos from text prompts by fine-tuning Stable Diffusion models. Unlike traditional text-to-video systems, this approach learns from just **one example video** to create infinite variations based on your text descriptions.
+
+### Key Capabilities
+
+- 🎬 **One-Shot Video Learning**: Train on a single input video (e.g., "a man skiing") and generate countless variations
+- 🎨 **Text-to-Video Generation**: Create videos by simply describing what you want (e.g., "Spider-Man is skiing", "a cat is eating a watermelon")
+- 🔧 **Custom Model Training**: Fine-tune Stable Diffusion on your own video dataset to create personalized video generation
+- 👤 **Subject Personalization**: Works with DreamBooth models to generate videos of specific people, characters, or objects
+- 🎭 **Style Transfer**: Apply different artistic styles (cartoon, comic, realistic) to generated videos
+
+### How It Works
+
+1. **Input**: Provide one example video (e.g., a skiing video)
+2. **Training**: The system fine-tunes a Stable Diffusion model to understand the motion and structure of your video
+3. **Generation**: Generate new videos by providing text prompts that describe variations (different subjects, styles, or scenarios)
+4. **Output**: Get coherent, motion-consistent videos that maintain the movement pattern of your input while matching your text description
+
+### What Makes This Special
+
+- **Efficiency**: Only requires ONE example video for training (not hundreds like traditional methods)
+- **Quality**: Leverages powerful Stable Diffusion models for high-quality generation
+- **Flexibility**: Works with any Stable Diffusion checkpoint (vanilla, fine-tuned, or DreamBooth models)
+- **Control**: Maintains temporal consistency and motion coherence across generated frames
+- **Customization**: Train on your own videos to create domain-specific generators
+
+### Real-World Applications
+
+- Create marketing videos with different subjects/styles from one template
+- Generate character animations from reference footage
+- Produce video variations for A/B testing
+- Create personalized video content at scale
+- Prototype video concepts quickly
 
 ## Setup
 
